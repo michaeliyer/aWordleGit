@@ -3290,11 +3290,11 @@ border: 5px solid aqua;
 }
   
 .jasmineCrockett {
-  background-color: wheat;
+  background-color: blue;
   color: red;
   font-family: "New Rocker", system-ui;
-  line-height: 2.4444rem;
-  font-size: 2.4444rem;
+  line-height: 2.22rem;
+  font-size: 2.22rem;
   border: solid rgb(29, 58, 118) 0.2rem;
   border-radius: 1.67rem;
 }
