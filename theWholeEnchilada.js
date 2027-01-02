@@ -26970,7 +26970,7 @@ export const wordleWords = [
         guess_6: null,
       },
       { word: "LYRIC",  
-        gameDate: "1/1/26",
+        gameDate: "1/1/27",
         myScore: 3,
         wordNumber: 2022,
         guess_1: "STEAL",
